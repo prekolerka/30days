@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyWay — 30 дней</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="tracker">
+      <header class="tracker__header">
+        <p class="tracker__label">MyWay</p>
+        <h1 class="tracker__title">30 дней учебы</h1>
+        <p class="tracker__subtitle">
+          Маленькие шаги каждый день складываются в новый путь.
+        </p>
+      </header>
+
+      <section class="summary">
+        <div class="summary__item">
+          <span class="summary__value" id="totalMinutes">0</span>
+          <span class="summary__text">минут всего</span>
+        </div>
+
+        <div class="summary__item">
+          <span class="summary__value" id="doneDays">0 / 30</span>
+          <span class="summary__text">дней отмечено</span>
+        </div>
+      </section>
+
+      <section class="progress">
+        <div class="progress__line">
+          <div class="progress__fill" id="progressFill"></div>
+        </div>
+        <p class="progress__text" id="progressText">0%</p>
+      </section>
+
+      <section class="days" id="daysList"></section>
+
+      <button class="reset-btn" id="resetBtn" type="button">
+        Сбросить прогресс
+      </button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
